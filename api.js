@@ -1,14 +1,12 @@
-const now = new Date()
-
 let mockStudentDb = [
     {
-        id: now.getTime(),
+        id: new Date().getTime(),
         firstName: "Leslie",
         lastName: "Andrews",
         email: "leslie.andrews@example.com"
     },
     {
-        id: now.getTime(),
+        id: new Date().getTime(),
         firstName: "Emma",
         lastName: "Baumgarten",
         email: "emma.baumgarten@example.com"
@@ -21,7 +19,7 @@ export function getStudentsAPI() {
 
 export function addStudentAPI(newStudentData) {
     let savedStudent = {
-        id: now.getTime(),
+        id: new Date().getTime(),
         firstName: newStudentData.firstName,
         lastName: newStudentData.lastName,
         email: newStudentData.email
